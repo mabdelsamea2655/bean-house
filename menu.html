@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bean House | Menu</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1 class="logo">☕ Bean House</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="menu.html" class="active">Menu</a>
+      <a href="contact.html">Contact</a>
+      <button id="themeBtn" type="button">Dark Mode</button>
+    </nav>
+  </header>
+
+  <main>
+    <h2 class="title">Our Menu</h2>
+
+    <div class="filters">
+      <button type="button" class="filter selected" data-type="all">All</button>
+      <button type="button" class="filter" data-type="hot">Hot Drinks</button>
+      <button type="button" class="filter" data-type="cold">Cold Drinks</button>
+      <button type="button" class="filter" data-type="dessert">Desserts</button>
+    </div>
+
+    <section class="cards">
+      <article class="card item" data-type="hot">
+        <span class="icon">☕</span><h3>Espresso</h3><p>40 EGP</p>
+      </article>
+      <article class="card item" data-type="hot">
+        <span class="icon">🥛</span><h3>Cappuccino</h3><p>60 EGP</p>
+      </article>
+      <article class="card item" data-type="cold">
+        <span class="icon">🧊</span><h3>Iced Latte</h3><p>70 EGP</p>
+      </article>
+      <article class="card item" data-type="cold">
+        <span class="icon">🍋</span><h3>Lemon Mint</h3><p>45 EGP</p>
+      </article>
+      <article class="card item" data-type="dessert">
+        <span class="icon">🍰</span><h3>Cheesecake</h3><p>85 EGP</p>
+      </article>
+      <article class="card item" data-type="dessert">
+        <span class="icon">🍪</span><h3>Cookies</h3><p>35 EGP</p>
+      </article>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Bean House</p>
+    <p>Made by: Mahmoud Mohsen Abdelaziz | ID: 202202655</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
